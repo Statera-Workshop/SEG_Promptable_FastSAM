@@ -1,0 +1,17 @@
+{
+ "name": "sam_fastsam",
+ "group": "EDGE",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "above the filled box, repeatable",
+ "metric": "mean mask IoU (box prompt)",
+ "value": 0.7608,
+ "chance": 0.6185,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.003,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 08:49",
+ "notes": "FastSAM-s (Zhao et al. 2023) through the ultralytics package (AGPL-3.0, installed separately); segments everything at 1024 px, then the mask that fits the box prompt best is taken; 400 instances in 70 frames, median IoU 0.832, 0.900 above 0.5, repeat IoU 1.0000; seed 777"
+}
